@@ -3,7 +3,6 @@
 Проект собирается **без внешних зависимостей** (кроме SQLite) и работает
 на Windows, Linux и macOS
 
-[ТЗ для индивидуального выполнения](https://github.com/mal-corp/rest-c/blob/main/src/modules/individual/README.md)
 
 ---
 
